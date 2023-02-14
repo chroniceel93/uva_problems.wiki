@@ -1,0 +1,1 @@
+Here I'll try and include writeups over the form and function of each problem I've completed, to the best of my ability. Keep in mind that though I have previous write ups achieving that aim, it has been months since I've written them.
