@@ -4,6 +4,6 @@ First, we check $n$ for evenness. If it is even, we set $r = \frac{n}{2}$. Other
 
 The function is called until, eventually, $r = 1$. This means we have arrived at a solution, and have a number of recursive function calls equal to the cycle length of the original $n - 2$. To get this number, we then return $t + 1$ for every recursion, ultimately returning the correct variable.
 
-I did implement the recursive function before adding the cache, to ensure that my logic was correct. Implementing the cache took the run time down from ~$0.300$ seconds to a reported $0.000$ seconds, lower than whatever timer resolution the judge bot returns. I am satisfied with this result.
+I did implement the recursive function before adding the cache, to ensure that my logic was correct. Implementing the cache took the run time down from about $0.300$ seconds to a reported $0.000$ seconds, lower than whatever timer resolution the judge bot returns. I am satisfied with this result.
 
 The PASCAL conversion was a straightforward port of the original, done in the same manner- First implementing the slower, recursive version of the program, and then implementing the cache. It runs notably slower than its C++ counterpart, in the end, which I'd *like* to ascribe to the rather heavy use of string operations present in the ported version. I'll make sure to profile it later.
